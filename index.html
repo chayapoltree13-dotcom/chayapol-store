@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CHAYAPOL STORE ร้านเสื้อผ้าสไตล์มินิมอล เลือกช้อปเสื้อผ้าที่ใช่สำหรับคุณ">
+  <title>CHAYAPOL STORE | Everyday Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">ส่งฟรีเมื่อช้อปครบ 999 บาท · เติมสไตล์ใหม่ให้ทุกวัน</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CHAYAPOL STORE หน้าแรก">
+      <span class="brand-mark">C.</span>
+      <span>CHAYAPOL<span class="brand-light"> STORE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="#home">หน้าแรก</a><a href="#shop">สินค้า</a><a href="#about">เกี่ยวกับเรา</a><a href="#contact">ติดต่อ</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="เปิดตะกร้าสินค้า">ตะกร้า <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW COLLECTION · 2026</p>
+        <h1>แต่งตัวให้เป็น<br><em>ตัวเองในทุกวัน</em></h1>
+        <p class="hero-description">ไอเทมเรียบง่ายที่ช่วยเติมความมั่นใจให้ทุกลุค<br>คัดสรรมาเพื่อสไตล์ที่เป็นคุณ</p>
+        <a class="primary-button" href="#shop">เลือกช้อปสินค้า <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> SIMPLE · COMFORTABLE · YOUR STYLE</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" role="img" aria-label="แฟชั่นเสื้อผ้าสไตล์มินิมอล"></div>
+        <div class="hero-stamp">DRESS<br>YOUR<br>MOOD.</div>
+        <div class="hero-caption">THE EVERYDAY EDIT / 01</div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>เลือกสไตล์ที่ใช่</h2></div>
+        <p class="muted">เสื้อผ้าดีไซน์เรียบ ใส่ได้บ่อย<br>แมตช์ได้หลายโอกาส</p>
+      </div>
+      <div class="shop-tools">
+        <div class="filters" role="group" aria-label="กรองประเภทสินค้า">
+          <button class="filter active" data-category="all">ทั้งหมด</button>
+          <button class="filter" data-category="เสื้อ">เสื้อ</button>
+          <button class="filter" data-category="กางเกง">กางเกง</button>
+          <button class="filter" data-category="แอ็กเซสซอรี">แอ็กเซสซอรี</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาสินค้า..." aria-label="ค้นหาสินค้า"></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="editorial" id="about">
+      <div class="editorial-image" role="img" aria-label="ลุคแฟชั่นมินิมอล"></div>
+      <div class="editorial-copy">
+        <p class="eyebrow">OUR PHILOSOPHY</p>
+        <h2>Less, but<br><em>better.</em></h2>
+        <p>เราเชื่อว่าเสื้อผ้าที่ดีไม่จำเป็นต้องซับซ้อน CHAYAPOL STORE เลือกนำเสนอไอเทมที่สวมใส่สบาย ดีไซน์เหนือกาลเวลา และช่วยให้คุณสนุกกับการแต่งตัวในแบบของตัวเอง</p>
+        <a class="text-link" href="#shop">ค้นพบคอลเลกชัน <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">✳</span><h3>คัดสรรคุณภาพ</h3><p>ใส่ใจวัสดุและรายละเอียด</p></div>
+      <div><span class="benefit-icon">↗</span><h3>ส่งไวทั่วประเทศ</h3><p>แพ็กสินค้าอย่างพิถีพิถัน</p></div>
+      <div><span class="benefit-icon">♡</span><h3>บริการด้วยใจ</h3><p>พร้อมช่วยเลือกไอเทมที่ใช่</p></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top"><div><a class="brand footer-brand" href="#"><span class="brand-mark">C.</span><span>CHAYAPOL<span class="brand-light"> STORE</span></span></a><p>Everyday pieces. Personal style.</p></div>
+      <div class="footer-contact"><p class="eyebrow">LET'S TALK</p><p>Instagram: @chayapol.store</p><p>Email: hello@chayapolstore.example</p><p class="small-note">* ช่องทางติดต่อเป็นข้อมูลตัวอย่าง สามารถแก้ไขได้</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 CHAYAPOL STORE</span><span>MADE FOR YOUR EVERYDAY</span></div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="ตะกร้าสินค้า" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>ตะกร้าของคุณ</h2></div><button id="cartClose" class="close-button" aria-label="ปิดตะกร้า">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">ยังไม่มีสินค้าในตะกร้า</p></div>
+    <div class="cart-summary"><div><span>ยอดรวม</span><strong id="cartTotal">฿0</strong></div><button class="primary-button checkout-button" id="checkoutButton">ดำเนินการสั่งซื้อ ↗</button><p class="small-note">ตัวอย่างเว็บไซต์สำหรับงานเรียน ระบบยังไม่เชื่อมต่อการชำระเงินจริง</p></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
